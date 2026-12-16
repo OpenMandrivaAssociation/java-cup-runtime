@@ -1,10 +1,10 @@
 Name:		java-cup-runtime
 Version:	11b.20160615
-Release:	1
+Release:	2
 Summary:	Java CUP 11b parser runtime
 Group:		Development/Java
 License:	CUP
-URL:		https://www2.cs.tum.edu/projects/cup/
+URL:		https://github.com/ultimate-pa/javacup
 # CUP 11b sources dated 2016-06-15. The snapshot also shipped
 # bin/JFlex.jar and bin/java-cup-11.jar; those binaries are not here.
 # Only the hand-written java_cup.runtime sources are compiled.
